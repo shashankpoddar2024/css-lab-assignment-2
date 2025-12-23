@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f4f7fb;
+}
+
+/* Hero banner */
+.hero {
+  background-color: black;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+/* Card components (Box Model) */
+.card {
+  background-color: white;
+  border: 2px solid #ccc;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+/* Text effects + animation */
+.animated {
+  text-transform: uppercase;
+  animation: colorChange 3s infinite alternate;
+}
+
+/* CSS Animation */
+@keyframes colorChange {
+  from {
+    color: white;
+  }
+  to {
+    color: orange;
+  }
+}
